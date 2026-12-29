@@ -5,20 +5,20 @@ const workExperiences: WorkExperience[] = [
     companyDescription:
       "Farsoft develops and supports information systems for the fresh produce industry, focusing largely on international fruit exports.",
     companyName: "Farsoft Solutions",
-    endDate: new Date(2022, 5, 31),
+    endDate: new Date(2022, 5, 30),
     languages: [
       {
         frameworks: [
           ".NET WPF",
           "Avalonia (Linux)",
           "Xamarin",
-          "Ranorex",
-          "Class Library",
+          ".NET Ports + Sockets",
+          "ZXing (Barcodes + QR)",
         ],
         languageName: "C#",
       },
       {
-        frameworks: ["Native Android", "MVVM", "Retrofit", "OkHttp"],
+        frameworks: ["Android SDK", "Retrofit", "OkHttp"],
         languageName: "Kotlin",
       },
       {
@@ -26,21 +26,27 @@ const workExperiences: WorkExperience[] = [
         languageName: "Dart",
       },
       {
-        frameworks: ["Clarion", "NetTalk"],
+        frameworks: ["NetTalk"],
         languageName: "Clarion",
       },
       {
-        frameworks: ["Git", "SVN", "TortoiseSVN"],
-        languageName: "Version control",
+        frameworks: ["MySQL"],
+        languageName: "Data & cloud",
       },
       {
         frameworks: [
-          "MySQL",
-          "UX & UI design",
+          "Ranorex",
+          "Git",
+          "SVN",
+          "TortoiseSVN",
           "Trello",
-          "ZXing (Barcodes + QR)",
+          "Google Play Console",
         ],
-        languageName: "Misc",
+        languageName: "Tooling",
+      },
+      {
+        frameworks: ["MVVM", "Class Library", "UX & UI design"],
+        languageName: "Practices",
       },
     ],
     startDate: new Date(2020, 6, 1),
@@ -49,10 +55,16 @@ const workExperiences: WorkExperience[] = [
     companyDescription:
       "Mediclinic Southern Africa operates a range of multi-disciplinary acute care private hospitals in South Africa and Namibia and focuses on providing value to our patients through safe, quality care in a patient friendly environment.",
     companyName: "Mediclinic",
-    endDate: new Date(2024, 5, 31),
+    endDate: new Date(2024, 5, 30),
     languages: [
       {
-        frameworks: [".NET MVC", ".NET API", "Blazor", "Class Library"],
+        frameworks: [
+          ".NET 6",
+          ".NET API",
+          ".NET Framework 4",
+          ".NET MVC",
+          "Blazor",
+        ],
         languageName: "C#",
       },
       {
@@ -60,16 +72,24 @@ const workExperiences: WorkExperience[] = [
         languageName: "Dart",
       },
       {
-        frameworks: ["jQuery", "AJAX", "React Native"],
+        frameworks: ["jQuery", "React Native"],
         languageName: "JavaScript",
       },
       {
-        frameworks: ["Unit testing", "xUnit", "flutter_test"],
-        languageName: "Testing",
+        frameworks: ["SQL", "T-SQL", "Firestore", "Firebase", "Azure"],
+        languageName: "Data & cloud",
       },
       {
-        frameworks: ["CSS", "HTML", "SQL", "Firebase", "Azure", "Git"],
-        languageName: "Misc",
+        frameworks: ["xUnit", "flutter_test", "Git"],
+        languageName: "Tooling",
+      },
+      {
+        frameworks: ["HTML", "CSS"],
+        languageName: "Markup & styling",
+      },
+      {
+        frameworks: ["AJAX", "Class Library", "Unit testing"],
+        languageName: "Practices",
       },
     ],
     startDate: new Date(2022, 5, 1),
@@ -80,20 +100,28 @@ const workExperiences: WorkExperience[] = [
     companyName: "DotDigital",
     languages: [
       {
-        frameworks: [".NET API", "Class Library"],
+        frameworks: [".NET API"],
         languageName: "C#",
       },
       {
         frameworks: ["Angular"],
-        languageName: "Typescript",
+        languageName: "TypeScript",
       },
       {
-        frameworks: ["Unit testing", "nUnit"],
-        languageName: "Testing",
+        frameworks: ["SQL", "BigQuery", "Azure", "Azure Service Bus"],
+        languageName: "Data & cloud",
       },
       {
-        frameworks: ["SCSS", "HTML", "SQL", "Azure", "Git"],
-        languageName: "Misc",
+        frameworks: ["nUnit", "Grafana", "Git"],
+        languageName: "Tooling",
+      },
+      {
+        frameworks: ["HTML", "SCSS"],
+        languageName: "Markup & styling",
+      },
+      {
+        frameworks: ["Class Library", "Unit testing"],
+        languageName: "Practices",
       },
     ],
     startDate: new Date(2024, 5, 1),
