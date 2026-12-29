@@ -53,7 +53,7 @@ const workExperiences: WorkExperience[] = [
   },
   {
     companyDescription:
-      "Mediclinic Southern Africa operates a range of multi-disciplinary acute care private hospitals in South Africa and Namibia and focuses on providing value to our patients through safe, quality care in a patient friendly environment.",
+      "Mediclinic Southern Africa operates a range of multi-disciplinary acute care private hospitals in South Africa and Namibia.",
     companyName: "Mediclinic",
     endDate: new Date(2024, 5, 30),
     languages: [
